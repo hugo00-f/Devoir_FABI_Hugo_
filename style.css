@@ -1,0 +1,323 @@
+
+body{
+    margin: 0;
+    font-family: "Raleway", sans-serif;
+}
+main{
+    width:100% ;
+    margin: auto;
+}
+header{
+    width:100% ;
+    margin: auto;
+    
+}
+
+.container{
+    max-width: 1440px;
+    margin: auto;
+    padding: 0 40px;
+}
+
+.logo{
+    width: 100px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li{
+    margin-left: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    padding-top: 20px;
+}
+
+nav a.active{
+    color: #0065FC;
+    border-top: 2px solid #0065FC;
+}
+
+
+h2{
+    margin-bottom: 8px;
+}
+
+p{
+    margin-top: 0;
+}
+
+
+.recherche{
+    display: flex;
+    width: fit-content;
+}
+
+.localisation{
+    width: 50px;
+    height: 50px;
+    background: #F2F2F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px 0 0 15px;
+}
+
+.recherche input{
+    width: 230px;
+    border: 1px solid #F2F2F2;
+    padding-left: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.recherche button{
+    background: #0065FC;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 0 15px 15px 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.filtres{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filtre{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 18px 5px 5px;
+    border: 2px solid #d9d9d9;
+    border-radius: 30px;
+    background: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filtre:hover{
+    background: #DEEBFF;
+}
+
+.icone{
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #DEEBFF;
+    border-radius: 50%;
+}
+
+.icone i{
+    color: #0065FC;
+}
+
+
+.info{
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.info i{
+    width: 25px;
+    height: 25px;
+
+    border: 1px solid #d9d9d9;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #0065FC;
+    font-size: 12px;
+}
+
+
+.hebergements{
+    background: #F2F2F2;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.carte{
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    height: 100%;
+}
+
+.carte img{
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.contenu{
+    padding: 12px;
+}
+
+.contenu h4{
+    margin: 0;
+}
+
+.contenu p{
+    margin: 8px 0;
+}
+
+.etoile{
+    color: #0065FC;
+}
+
+.grey{
+    color: #d9d9d9;
+}
+
+.populaires{
+    background: #F2F2F2;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+}
+
+.populaires .fa-star{
+    color: #0065FC;
+}
+
+.populaire-carte{
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.populaire-carte img{
+    width: 130px;
+    height: 145px;
+    object-fit: cover;
+}
+
+.populaire-carte .contenu{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 12px;
+}
+
+.activites{
+    margin-top: 60px;
+}
+
+.activites h2{
+    margin-bottom: 30px;
+}
+
+.activite{
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform .2s;
+}
+
+.activite:hover{
+    transform: translateY(-3px);
+}
+
+.activite img{
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+}
+
+.activite-petite,.activite-mini{
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    transition: transform .2s;
+}
+
+.activite-petite:hover,.activite-mini:hover{
+    transform: translateY(-3px);
+}
+
+.activite-petite img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.activite-mini img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding:18px;
+}
+
+.card-title{
+    font-size:16px;
+    font-weight:700;
+    margin:0;
+}
+
+footer{
+    background:#F2F2F2;
+    margin-top:60px;
+}
+
+footer .container{
+    padding:40px;
+}
+
+footer h4{
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+footer p{
+    margin-bottom:12px;
+    cursor:pointer;
+}
+
+footer p:hover{
+    color:#0065FC;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+}
+
+a:hover{
+    color:#0065FC;
+}
